@@ -1,0 +1,27 @@
+{   "eval_mode":    "model",
+    "vectorize":     true,
+    "mp_context": "spawn",
+    "dataset": "metaworld",
+    "normalize":  true,
+    "num_envs": 1,
+    "num_cams": 2,
+    "camera_id":    2,
+    "image_height": 224,
+    "image_width":  224,
+    "fps": 80,    
+
+    "d_proprio":    4,
+    "d_act":        4,
+    "T_obs":        1,
+    "T_pred":       16,
+    "T_act":        8,
+
+    "d_model":      512,
+    "d_emb":      32,
+    "nhead":        8,
+    "num_layers":   6,
+
+    "T_flow":       10,
+    "batch_size":   256,
+    "epochs":       250
+}
